@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>プライバシーポリシー - BugGuard</title>
+    <style>
+        :root {
+            --primary-color: #0d9488; /* BugGuardのテーマカラー(teal-600)に合わせました */
+            --text-color: #1f2937;
+            --bg-color: #f8fafc;
+            --container-bg: #ffffff;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.7;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--container-bg);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            font-size: 2rem;
+            color: #111827;
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            font-size: 1.4rem;
+            margin-top: 40px;
+            padding-left: 12px;
+            border-left: 5px solid var(--primary-color);
+            color: #1f2937;
+        }
+        h3 {
+            font-size: 1.1rem;
+            margin-top: 25px;
+            color: #374151;
+        }
+        p, li {
+            margin-bottom: 12px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        .note {
+            background-color: #f0fdfa; /* teal系の薄い背景色 */
+            padding: 15px;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            border: 1px solid #ccfbf1;
+        }
+        .contact-box {
+            background-color: #f3f4f6;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 30px;
+        }
+        footer {
+            margin-top: 50px;
+            text-align: right;
+            font-size: 0.9rem;
+            color: #6b7280;
+        }
+        a { color: var(--primary-color); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        @media (max-width: 600px) {
+            body { padding: 20px 10px; }
+            .container { padding: 25px 20px; }
+            h1 { font-size: 1.6rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>プライバシーポリシー</h1>
+        <p>「あひる」（以下、「当方」）は、スマートフォン向けアプリ「BugGuard」（以下、「本アプリ」）における、ユーザーの個人情報およびプライバシー情報の取り扱いについて、以下のとおり定めます。</p>
+
+        <h2>1. 取得する情報および利用目的</h2>
+        <p>本アプリは、ユーザーの利便性向上および機能提供のため、以下の情報を取得・利用する場合があります。</p>
+
+        <h3>(1) 配置データおよび設定情報</h3>
+        <ul>
+            <li><strong>利用目的:</strong> ユーザーが入力した間取り情報、対策グッズの配置場所、および有効期限を管理・表示するため。</li>
+            <li><strong>取り扱い:</strong> これらのデータは、ユーザーの端末内（ローカルストレージ）にのみ保存されます。当方が外部のサーバー等で直接収集・閲覧することはありません。（※将来的なクラウドバックアップ機能の提供時を除きます）</li>
+        </ul>
+
+        <h3>(2) 位置情報（任意）</h3>
+        <ul>
+            <li><strong>利用目的:</strong> ユーザーの現在地に基づいた、季節や地域連動型の「害虫発生アラート」や「対策図鑑」の最適化を行うため。</li>
+            <li><strong>取り扱い:</strong> 位置情報の取得はユーザーが許可した場合のみ行われ、アプリ内の機能提供にのみ使用されます。当方が個人の特定に結びつく形で位置情報を保存・追跡することはありません。</li>
+        </ul>
+
+        <h3>(3) プッシュ通知のためのトークン情報</h3>
+        <ul>
+            <li><strong>利用目的:</strong> 対策グッズの期限切れ間近の通知や、システムの警報アラートをユーザー端末へ送信するため。</li>
+        </ul>
+
+        <h2>2. 第三者サービスおよびAPIの利用</h2>
+        <p>本アプリは、アプリの安定稼働およびプッシュ通知の配信等のため、以下の第三者サービスを利用する場合があります。送信されるデータは各社のプライバシーポリシーに基づき管理されます。</p>
+
+        <h3>Expo / Firebase Cloud Messaging</h3>
+        <p>プッシュ通知の配信や、アプリのクラッシュ情報等の収集のために利用される場合があります。</p>
+        <ul>
+            <li><a href="https://expo.dev/privacy" target="_blank">Expo プライバシーポリシー</a></li>
+            <li><a href="https://policies.google.com/privacy" target="_blank">Google プライバシーポリシー</a></li>
+        </ul>
+
+        <h2>3. データの保存と削除</h2>
+        <p>本アプリで登録された間取りやグッズ配置のデータは、原則としてユーザーの端末内に保存されます。アプリをアンインストールすることで、これらのローカルデータは端末から完全に削除されます。</p>
+
+        <h2>4. 免責事項（重要）</h2>
+        <div class="note">
+            <p>本アプリの利用にあたり、以下の事項をあらかじめご了承ください。</p>
+            <ul>
+                <li><strong>防虫効果の非保証:</strong> 本アプリは対策グッズの管理を補助するツールであり、害虫の完全な駆除や侵入防止を保証するものではありません。</li>
+                <li><strong>損害への責任:</strong> 本アプリの利用（通知の遅延、データの消失、害虫による被害等）に起因してユーザーまたは第三者に生じた直接的、間接的、付随的、特別、または結果的な損害について、当方は法令で許容される限り、一切の責任を負わないものとします。</li>
+            </ul>
+        </div>
+
+        <h2>5. プライバシーポリシーの変更</h2>
+        <p>当方は、法令の改正やアプリの機能追加（アカウント連携機能の実装など）に伴い、本ポリシーを予告なく変更することがあります。変更後のポリシーは、本ページまたはアプリ内に掲載された時点から効力を生じるものとします。</p>
+
+        <div class="contact-box">
+            <h2>6. お問い合わせ窓口</h2>
+            <p>本ポリシーに関するお問い合わせは、以下の連絡先までお願いいたします。</p>
+            <p>
+                開発者: あひる<br>
+                Email: duck.ahiru.z[アットマーク]gmail.com([アットマーク]は@に書き換えてください)<br>
+                URL: https://x.com/duck_ahiru_Z
+            </p>
+        </div>
+
+        <footer>
+            制定日：2026年6月25日<br>
+            最終改定日：2026年6月25日
+        </footer>
+    </div>
+</body>
+</html>
